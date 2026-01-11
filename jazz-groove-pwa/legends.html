@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="description" content="Jazz Legends - Explore the masters who shaped jazz history">
+  <title>Jazz Legends - The Jazz Groove</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="content-page">
+  <div class="app">
+    <!-- Navigation Header -->
+    <header class="nav-header">
+      <div class="nav-left">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+            <path d="M20 5C12 5 8 12 8 20C8 28 12 35 20 35" stroke="#d4a84b" stroke-width="2" fill="none"/>
+            <circle cx="20" cy="20" r="4" fill="#d4a84b"/>
+            <path d="M24 12C28 14 30 17 30 20C30 23 28 26 24 28" stroke="#d4a84b" stroke-width="2" fill="none"/>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-the">THE</span>
+            <span class="logo-jazz">JAZZ</span>
+            <span class="logo-groove">GROOVE</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="donate.html" class="nav-link">PREMIUM PLUS</a>
+          <a href="help.html" class="nav-link">HELP CENTER</a>
+          <div class="nav-dropdown">
+            <button class="nav-link nav-more" id="navMoreBtn">
+              MORE
+              <svg viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            </button>
+            <div class="nav-dropdown-menu" id="navDropdownMenu">
+              <a href="about.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                About Us
+              </a>
+              <a href="blog.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+                Blog
+              </a>
+              <a href="legends.html" class="dropdown-item active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>
+                Jazz Legends
+              </a>
+              <a href="jazz-tonight.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                Jazz Tonight
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="donate.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                Donate
+              </a>
+              <a href="devices.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                Devices & Apps
+              </a>
+              <a href="contact.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                Contact
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <a href="donate.html" class="btn-donate">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; margin-right: 6px;"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          Donate
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-carousel">
+      <div class="hero-slides">
+        <div class="hero-slide active">
+          <div class="hero-slide-bg" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Miles_Davis_by_Palumbo.jpg/1920px-Miles_Davis_by_Palumbo.jpg'); background-position: center 20%;"></div>
+        </div>
+      </div>
+      <div class="hero-carousel-overlay"></div>
+      <div class="hero-carousel-content">
+        <h1 class="hero-carousel-title">Jazz Legends</h1>
+        <p class="hero-carousel-subtitle">Explore the masters who shaped the sound of a century</p>
+      </div>
+    </section>
+
+    <!-- Legends Section -->
+    <div class="page-content legends-section">
+      <div class="legends-header scroll-reveal">
+        <h2>The Masters of Jazz</h2>
+        <p>From the smoky clubs of New Orleans to the concert halls of the world, these artists defined the sound of jazz across the decades.</p>
+      </div>
+
+      <!-- Era Filters -->
+      <div class="legends-filters scroll-reveal">
+        <button class="legend-filter active" data-era="all">All Eras</button>
+        <button class="legend-filter" data-era="swing">Swing Era</button>
+        <button class="legend-filter" data-era="bebop">Bebop</button>
+        <button class="legend-filter" data-era="cool">Cool Jazz</button>
+        <button class="legend-filter" data-era="hardbop">Hard Bop</button>
+        <button class="legend-filter" data-era="modern">Modern</button>
+      </div>
+
+      <!-- Artist Grid -->
+      <div class="artist-grid stagger-children animate">
+        <!-- Miles Davis -->
+        <div class="artist-card" data-era="bebop cool hardbop">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/640px-Miles_Davis_by_Palumbo_cropped.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Miles Davis</h3>
+            <span class="artist-card-era">1926 - 1991</span>
+            <p class="artist-card-bio">The Prince of Darkness revolutionized jazz multiple times, from cool jazz to modal jazz to jazz fusion. His album "Kind of Blue" remains the best-selling jazz album of all time.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- John Coltrane -->
+        <div class="artist-card" data-era="bebop hardbop">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/U.S._Naval_Reserve_portrait_of_Johnny_Coltrane_edit.jpg/480px-U.S._Naval_Reserve_portrait_of_Johnny_Coltrane_edit.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">John Coltrane</h3>
+            <span class="artist-card-era">1926 - 1967</span>
+            <p class="artist-card-bio">Trane pushed the boundaries of harmonic improvisation with "sheets of sound" and spiritual explorations. His album "A Love Supreme" is considered a masterpiece of devotional music.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Ella Fitzgerald -->
+        <div class="artist-card" data-era="swing bebop">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ella_Fitzgerald_6_%28cropped%29.jpg/640px-Ella_Fitzgerald_6_%28cropped%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Ella Fitzgerald</h3>
+            <span class="artist-card-era">1917 - 1996</span>
+            <p class="artist-card-bio">The First Lady of Song possessed impeccable diction, phrasing, and a vocal range spanning three octaves. Her Songbook series remains the definitive interpretation of American standards.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Duke Ellington -->
+        <div class="artist-card" data-era="swing">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Duke_Ellington_-_publicity.JPG/640px-Duke_Ellington_-_publicity.JPG')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Duke Ellington</h3>
+            <span class="artist-card-era">1899 - 1974</span>
+            <p class="artist-card-bio">The Duke led his orchestra for nearly 50 years, composing over 1,000 pieces. His sophisticated arrangements and compositions like "Take the 'A' Train" defined big band jazz.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Louis Armstrong -->
+        <div class="artist-card" data-era="swing">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Louis_Armstrong_in_Color_%28restored%29.jpg/640px-Louis_Armstrong_in_Color_%28restored%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Louis Armstrong</h3>
+            <span class="artist-card-era">1901 - 1971</span>
+            <p class="artist-card-bio">Satchmo transformed jazz from ensemble music into a soloist's art form. His virtuosic trumpet playing and distinctive gravelly voice made him the first true jazz celebrity.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Billie Holiday -->
+        <div class="artist-card" data-era="swing">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg/640px-Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Billie Holiday</h3>
+            <span class="artist-card-era">1915 - 1959</span>
+            <p class="artist-card-bio">Lady Day's deeply personal vocal style and emotional depth transformed popular song into art. Her rendition of "Strange Fruit" remains one of the most powerful protest songs ever recorded.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Charlie Parker -->
+        <div class="artist-card" data-era="bebop">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Charlie_Parker%2C_Tommy_Potter%2C_Miles_Davis%2C_Max_Roach_%28Gottlieb_06941%29.jpg/640px-Charlie_Parker%2C_Tommy_Potter%2C_Miles_Davis%2C_Max_Roach_%28Gottlieb_06941%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Charlie Parker</h3>
+            <span class="artist-card-era">1920 - 1955</span>
+            <p class="artist-card-bio">Bird's lightning-fast improvisations and complex harmonic ideas co-invented bebop and changed jazz forever. His virtuosity on alto saxophone remains unsurpassed.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Thelonious Monk -->
+        <div class="artist-card" data-era="bebop">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Thelonious_Monk%2C_Minton%27s_Playhouse%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb_06201%29.jpg/640px-Thelonious_Monk%2C_Minton%27s_Playhouse%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb_06201%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Thelonious Monk</h3>
+            <span class="artist-card-era">1917 - 1982</span>
+            <p class="artist-card-bio">The High Priest of Bebop crafted angular melodies and unexpected harmonies that confused contemporaries but influenced generations. "Round Midnight" is among the most recorded jazz compositions.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Dave Brubeck -->
+        <div class="artist-card" data-era="cool">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dave_Brubeck_%281964%29.jpg/640px-Dave_Brubeck_%281964%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Dave Brubeck</h3>
+            <span class="artist-card-era">1920 - 2012</span>
+            <p class="artist-card-bio">Brubeck brought jazz to college campuses and experimented with unusual time signatures. "Take Five" in 5/4 time became one of the best-selling jazz singles ever.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Dizzy Gillespie -->
+        <div class="artist-card" data-era="bebop">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dizzy_Gillespie_by_Carl_Van_Vechten_%28cropped%29_%282%29.jpg/640px-Dizzy_Gillespie_by_Carl_Van_Vechten_%28cropped%29_%282%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Dizzy Gillespie</h3>
+            <span class="artist-card-era">1917 - 1993</span>
+            <p class="artist-card-bio">With his bent horn and bulging cheeks, Dizzy co-created bebop and pioneered Afro-Cuban jazz. His compositions "A Night in Tunisia" and "Salt Peanuts" remain jazz standards.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Herbie Hancock -->
+        <div class="artist-card" data-era="hardbop modern">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Herbie_Hancock_2023.jpg/640px-Herbie_Hancock_2023.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Herbie Hancock</h3>
+            <span class="artist-card-era">1940 - Present</span>
+            <p class="artist-card-bio">From Miles Davis's second great quintet to "Rockit," Herbie continually reinvents himself. His "Headhunters" album fused jazz with funk and became the first jazz album to go platinum.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+
+        <!-- Stan Getz -->
+        <div class="artist-card" data-era="cool">
+          <div class="artist-card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Stan_Getz%2C_tenor_saxophonist_at_Kastrup_Airport_CPH%2C_Copenhagen_%28cropped%29.jpg/640px-Stan_Getz%2C_tenor_saxophonist_at_Kastrup_Airport_CPH%2C_Copenhagen_%28cropped%29.jpg')"></div>
+          <div class="artist-card-overlay"></div>
+          <div class="artist-card-content">
+            <h3 class="artist-card-name">Stan Getz</h3>
+            <span class="artist-card-era">1927 - 1991</span>
+            <p class="artist-card-bio">The Sound defined cool jazz with his lyrical tenor saxophone. His collaboration with Joao Gilberto on "Getz/Gilberto" brought bossa nova to America and won Album of the Year.</p>
+            <a href="#" class="artist-card-cta">Explore Artist</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+              <path d="M20 5C12 5 8 12 8 20C8 28 12 35 20 35" stroke="#d4a84b" stroke-width="2" fill="none"/>
+              <circle cx="20" cy="20" r="4" fill="#d4a84b"/>
+              <path d="M24 12C28 14 30 17 30 20C30 23 28 26 24 28" stroke="#d4a84b" stroke-width="2" fill="none"/>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-the">THE</span>
+              <span class="logo-jazz">JAZZ</span>
+              <span class="logo-groove">GROOVE</span>
+            </div>
+          </div>
+          <p class="footer-tagline">The Foundation to Advance Jazz is a 501(c)(3) nonprofit organization.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>COMPANY</h4>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="blog.html">Blog</a>
+          </div>
+          <div class="footer-column">
+            <h4>DISCOVER</h4>
+            <a href="legends.html">Jazz Legends</a>
+            <a href="jazz-tonight.html">Jazz Tonight</a>
+            <a href="index.html">Listen Now</a>
+          </div>
+          <div class="footer-column">
+            <h4>SUPPORT US</h4>
+            <a href="donate.html">Donate</a>
+            <a href="donate.html">Premium Plus</a>
+            <a href="help.html">Help Center</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Foundation to Advance Jazz</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mini Player -->
+    <div class="mini-player" id="miniPlayer">
+      <div class="mini-player-progress">
+        <div class="mini-player-progress-bar" id="miniProgress"></div>
+      </div>
+      <div class="mini-player-art">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/200px-Miles_Davis_by_Palumbo_cropped.jpg" alt="Album art">
+      </div>
+      <div class="mini-player-info">
+        <div class="mini-player-track">So What</div>
+        <div class="mini-player-artist">Miles Davis</div>
+      </div>
+      <div class="mini-player-controls">
+        <button class="mini-player-btn play-btn" id="miniPlayBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </button>
+      </div>
+      <button class="mini-player-channel" id="miniChannel">Mix 1</button>
+      <a href="index.html" class="mini-player-expand" title="Expand player">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Navigation dropdown
+    const navMoreBtn = document.getElementById('navMoreBtn');
+    const navDropdownMenu = document.getElementById('navDropdownMenu');
+
+    navMoreBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navDropdownMenu.classList.toggle('open');
+      navMoreBtn.classList.toggle('active');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!navDropdownMenu.contains(e.target)) {
+        navDropdownMenu.classList.remove('open');
+        navMoreBtn.classList.remove('active');
+      }
+    });
+
+    // Era filter functionality
+    const filters = document.querySelectorAll('.legend-filter');
+    const artistCards = document.querySelectorAll('.artist-card');
+
+    filters.forEach(filter => {
+      filter.addEventListener('click', () => {
+        filters.forEach(f => f.classList.remove('active'));
+        filter.classList.add('active');
+
+        const era = filter.dataset.era;
+
+        artistCards.forEach(card => {
+          if (era === 'all' || card.dataset.era.includes(era)) {
+            card.style.display = 'block';
+            card.style.animation = 'staggerFadeIn 0.5s ease forwards';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Scroll reveal animation
+    const scrollRevealElements = document.querySelectorAll('.scroll-reveal');
+
+    const revealOnScroll = () => {
+      scrollRevealElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('revealed');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+    // Mini player - show after scroll
+    const miniPlayer = document.getElementById('miniPlayer');
+    let lastScrollY = 0;
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        miniPlayer.classList.add('visible');
+        document.body.classList.add('mini-player-active');
+      } else {
+        miniPlayer.classList.remove('visible');
+        document.body.classList.remove('mini-player-active');
+      }
+      lastScrollY = window.scrollY;
+    });
+
+    // Mini player play/pause toggle
+    const miniPlayBtn = document.getElementById('miniPlayBtn');
+    let isPlaying = false;
+
+    miniPlayBtn.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      if (isPlaying) {
+        miniPlayBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>';
+      } else {
+        miniPlayBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>';
+      }
+    });
+  </script>
+</body>
+</html>

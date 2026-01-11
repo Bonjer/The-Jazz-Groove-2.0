@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="description" content="The Jazz Groove - Laid-back jazz streaming radio">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>The Jazz Groove</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Support Banner -->
+  <div class="support-banner" id="supportBanner">
+    <div class="support-banner-content">
+      <span class="support-banner-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+      </span>
+      <span class="support-banner-text">
+        <strong>APP ISSUE?</strong> Delete the App. Reinstall it. Sign in and enjoy! Human support at <a href="tel:833-789-5299">833-789-5299</a>
+      </span>
+    </div>
+    <button class="support-banner-close" id="closeSupportBanner" aria-label="Close banner">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+    </button>
+  </div>
+
+  <div class="app">
+    <!-- Navigation Header -->
+    <header class="nav-header">
+      <div class="nav-left">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+            <path d="M20 5C12 5 8 12 8 20C8 28 12 35 20 35" stroke="#d4a84b" stroke-width="2" fill="none"/>
+            <circle cx="20" cy="20" r="4" fill="#d4a84b"/>
+            <path d="M24 12C28 14 30 17 30 20C30 23 28 26 24 28" stroke="#d4a84b" stroke-width="2" fill="none"/>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-the">THE</span>
+            <span class="logo-jazz">JAZZ</span>
+            <span class="logo-groove">GROOVE</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="donate.html" class="nav-link">PREMIUM PLUS</a>
+          <a href="help.html" class="nav-link">HELP CENTER</a>
+          <div class="nav-dropdown">
+            <button class="nav-link nav-more" id="navMoreBtn">
+              MORE
+              <svg viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            </button>
+            <div class="nav-dropdown-menu" id="navDropdownMenu">
+              <a href="about.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                About Us
+              </a>
+              <a href="blog.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+                Blog
+              </a>
+              <a href="legends.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>
+                Jazz Legends
+              </a>
+              <a href="jazz-tonight.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                Jazz Tonight
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="donate.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                Donate
+              </a>
+              <a href="devices.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                Devices & Apps
+              </a>
+              <a href="contact.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                Contact
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <a href="donate.html" class="btn-donate">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; margin-right: 6px;"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          Donate
+        </a>
+        <button class="btn-profile" id="btnProfile" aria-label="User Profile">
+          <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section with Channel Background -->
+    <main class="hero-section" id="heroSection">
+      <div class="hero-background" id="heroBackground">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/The_Spotted_Cat_New_Orleans_2015_-_Shotgun_Jazz_Band.jpg" alt="New Orleans Jazz Club" id="heroImage">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title" id="heroTitle">Laid-Back Jazz</h1>
+        <p class="hero-channel" id="heroChannel">Mix 1</p>
+      </div>
+      <div class="hero-credit-box">
+        <span class="hero-credit" id="heroCredit">The Spotted Cat Music Club, New Orleans</span>
+        <span class="hero-source">Wikimedia Commons</span>
+      </div>
+    </main>
+
+    <!-- Recently Played Section -->
+    <section class="recently-played" id="recentlyPlayed">
+      <div class="section-header">
+        <h2>Recently Played</h2>
+        <span class="channel-badge" id="channelBadge">Gems</span>
+        <a href="#" class="view-all">View All</a>
+      </div>
+      <div class="album-carousel" id="albumCarousel">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+              <path d="M20 5C12 5 8 12 8 20C8 28 12 35 20 35" stroke="#d4a84b" stroke-width="2" fill="none"/>
+              <circle cx="20" cy="20" r="4" fill="#d4a84b"/>
+              <path d="M24 12C28 14 30 17 30 20C30 23 28 26 24 28" stroke="#d4a84b" stroke-width="2" fill="none"/>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-the">THE</span>
+              <span class="logo-jazz">JAZZ</span>
+              <span class="logo-groove">GROOVE</span>
+            </div>
+          </div>
+          <p class="footer-tagline">The Foundation to Advance Jazz is a 501(c)(3) nonprofit organization.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+          <div class="footer-apps">
+            <a href="#" class="app-badge" aria-label="Download on App Store">
+              <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" height="40">
+            </a>
+            <a href="#" class="app-badge" aria-label="Get it on Google Play">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" height="40">
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>COMPANY</h4>
+            <a href="about.html">About</a>
+            <a href="#">Contact</a>
+            <a href="blog.html">Blog</a>
+          </div>
+          <div class="footer-column">
+            <h4>SUPPORT US</h4>
+            <a href="donate.html">Donate</a>
+            <a href="#">Donate a Car</a>
+            <a href="help.html">Help Center</a>
+          </div>
+          <div class="footer-column">
+            <h4>OTHER LINKS</h4>
+            <a href="donate.html">Premium Plus</a>
+            <a href="jazz-tonight.html">Jazz Tonight</a>
+          </div>
+          <div class="footer-column">
+            <h4>CO-BROWSE CODE</h4>
+            <p class="cobrowse-code" id="cobrowseCode">3600</p>
+            <p class="cobrowse-desc">With your permission, to help assist you when you speak or chat with Jazz Groove support.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Foundation to Advance Jazz</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Live Assistance Button -->
+    <button class="live-assistance" id="liveAssistance">
+      <span class="live-dot"></span>
+      LIVE ASSISTANCE
+    </button>
+
+    <!-- Player Bar (fixed bottom) -->
+    <div class="player-bar" id="playerBar">
+      <div class="player-album-art" id="playerAlbumArt">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/120px-Miles_Davis_by_Palumbo_cropped.jpg" alt="Album Art" class="album-art-img" id="playerAlbumImg">
+      </div>
+
+      <div class="player-track-info">
+        <span class="now-playing-label">NOW PLAYING</span>
+        <span class="track-name" id="trackName">The Jazz Groove</span>
+        <span class="artist-name" id="artistName"></span>
+      </div>
+
+      <div class="player-controls">
+        <button class="btn-info" id="btnInfo" aria-label="Track info">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 16v-4M12 8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="btn-play" id="btnPlay" aria-label="Play">
+          <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="6" y="4" width="4" height="16" fill="currentColor"/><rect x="14" y="4" width="4" height="16" fill="currentColor"/></svg>
+        </button>
+        <button class="btn-skip" id="btnSkip" aria-label="Skip">
+          <svg viewBox="0 0 24 24"><path d="M5 4l10 8-10 8V4zM19 4v16" stroke="currentColor" stroke-width="2" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+      <div class="player-extras">
+        <button class="btn-icon" id="btnSettings" aria-label="Settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button class="btn-icon" id="btnMute" aria-label="Volume">
+          <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3z" fill="currentColor"/><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="currentColor"/></svg>
+        </button>
+        <button class="btn-icon" id="btnShare" aria-label="Share">
+          <svg viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8M16 6l-4-4-4 4M12 2v13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </button>
+        <div class="station-selector" id="stationSelector">
+          <span class="selector-label">Select Station</span>
+          <span class="selector-value" id="selectorValue">Gems</span>
+          <svg class="selector-arrow" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station Selector Dropdown -->
+    <div class="station-dropdown" id="stationDropdown">
+      <div class="dropdown-content">
+        <button class="station-option" data-channel="mix1">
+          <span class="station-name">Mix 1</span>
+          <span class="station-desc">Laid-back instrumental jazz</span>
+        </button>
+        <button class="station-option" data-channel="mix2">
+          <span class="station-name">Mix 2</span>
+          <span class="station-desc">Alternate instrumental mix</span>
+        </button>
+        <button class="station-option" data-channel="dreams">
+          <span class="station-name">Dreams</span>
+          <span class="station-desc">Soft jazz for sleep</span>
+        </button>
+        <button class="station-option" data-channel="gems">
+          <span class="station-name">Gems</span>
+          <span class="station-desc">Vocal standards</span>
+        </button>
+        <button class="station-option" data-channel="smooth">
+          <span class="station-name">Smooth Jazz</span>
+          <span class="station-desc">Singers & instrumentalists</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Sleep Timer Modal -->
+    <div class="modal" id="sleepModal">
+      <div class="modal-content">
+        <h2>Sleep Timer</h2>
+        <div class="timer-options" id="timerOptions">
+          <button data-minutes="15">15 min</button>
+          <button data-minutes="30">30 min</button>
+          <button data-minutes="45">45 min</button>
+          <button data-minutes="60">1 hour</button>
+          <button data-minutes="90">1.5 hours</button>
+          <button data-minutes="0">Off</button>
+        </div>
+        <p class="timer-status" id="timerStatus"></p>
+        <button class="btn-close" id="closeSleepModal">Close</button>
+      </div>
+    </div>
+
+    <!-- User Profile Modal -->
+    <div class="modal" id="profileModal">
+      <div class="modal-content profile-content">
+        <div class="profile-header">
+          <div class="avatar" id="userAvatar">JL</div>
+          <div class="user-info">
+            <h2 id="userName">Jazz Listener</h2>
+            <p id="userEmail">listener@jazzgroove.org</p>
+          </div>
+          <button class="btn-modal-close" id="closeProfileModal">&times;</button>
+        </div>
+
+        <div class="stats-summary">
+          <div class="stat-card">
+            <span class="stat-value" id="totalTime">0h 0m</span>
+            <span class="stat-label">Total Listening Time</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="trackCount">0</span>
+            <span class="stat-label">Tracks Played</span>
+          </div>
+        </div>
+
+        <div class="listening-history">
+          <h3>Recent Listening History</h3>
+          <div class="history-list" id="historyList">
+            <p class="no-history">No listening history yet. Start playing!</p>
+          </div>
+        </div>
+
+        <button class="btn-clear" id="clearHistory">Clear History</button>
+      </div>
+    </div>
+
+    <!-- Visualizer Canvas (behind content) -->
+    <canvas id="visualizer" class="visualizer"></canvas>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+  <script>
+    // Support Banner
+    const supportBanner = document.getElementById('supportBanner');
+    const closeSupportBanner = document.getElementById('closeSupportBanner');
+
+    // Check if banner was previously closed
+    if (localStorage.getItem('supportBannerClosed') === 'true') {
+      supportBanner.classList.add('hidden');
+    }
+
+    closeSupportBanner.addEventListener('click', () => {
+      supportBanner.classList.add('hidden');
+      localStorage.setItem('supportBannerClosed', 'true');
+    });
+
+    // Navigation dropdown
+    const navMoreBtn = document.getElementById('navMoreBtn');
+    const navDropdownMenu = document.getElementById('navDropdownMenu');
+
+    navMoreBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navDropdownMenu.classList.toggle('open');
+      navMoreBtn.classList.toggle('active');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!navDropdownMenu.contains(e.target)) {
+        navDropdownMenu.classList.remove('open');
+        navMoreBtn.classList.remove('active');
+      }
+    });
+  </script>
+</body>
+</html>

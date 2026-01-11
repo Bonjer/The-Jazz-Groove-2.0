@@ -1,0 +1,37 @@
+{
+  "name": "The Jazz Groove",
+  "short_name": "Jazz Groove",
+  "description": "Laid-back jazz streaming radio - 5 curated channels",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Mix 1",
+      "url": "/?channel=mix1",
+      "icons": [{"src": "icons/icon-192.svg", "sizes": "192x192"}]
+    },
+    {
+      "name": "Dreams",
+      "url": "/?channel=dreams",
+      "icons": [{"src": "icons/icon-192.svg", "sizes": "192x192"}]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="description" content="About The Jazz Groove - Laid-back jazz streaming radio">
+  <title>About - The Jazz Groove</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Navigation Header -->
+    <header class="nav-header">
+      <div class="nav-left">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+            <path d="M20 5C12 5 8 12 8 20C8 28 12 35 20 35" stroke="#d4a84b" stroke-width="2" fill="none"/>
+            <circle cx="20" cy="20" r="4" fill="#d4a84b"/>
+            <path d="M24 12C28 14 30 17 30 20C30 23 28 26 24 28" stroke="#d4a84b" stroke-width="2" fill="none"/>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-the">THE</span>
+            <span class="logo-jazz">JAZZ</span>
+            <span class="logo-groove">GROOVE</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="donate.html" class="nav-link">PREMIUM PLUS</a>
+          <a href="help.html" class="nav-link">HELP CENTER</a>
+          <div class="nav-dropdown">
+            <button class="nav-link nav-more" id="navMoreBtn">
+              MORE
+              <svg viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            </button>
+            <div class="nav-dropdown-menu" id="navDropdownMenu">
+              <a href="about.html" class="dropdown-item active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                About Us
+              </a>
+              <a href="blog.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+                Blog
+              </a>
+              <a href="legends.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>
+                Jazz Legends
+              </a>
+              <a href="jazz-tonight.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                Jazz Tonight
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="donate.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                Donate
+              </a>
+              <a href="devices.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                Devices & Apps
+              </a>
+              <a href="contact.html" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                Contact
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <a href="donate.html" class="btn-donate">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; margin-right: 6px;"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          Donate
+        </a>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <div class="page-content">
+      <!-- Jazz Legends Hero - Verified Wikimedia Commons Images -->
+      <div class="about-hero">
+        <div class="album-cover">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dave_Brubeck_%281964%29.jpg/400px-Dave_Brubeck_%281964%29.jpg" alt="Dave Brubeck" loading="lazy">
+        </div>
+        <div class="album-cover">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/400px-Miles_Davis_by_Palumbo_cropped.jpg" alt="Miles Davis" loading="lazy">
+        </div>
+        <div class="album-cover">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ella_Fitzgerald_6_%28cropped%29.jpg/400px-Ella_Fitzgerald_6_%28cropped%29.jpg" alt="Ella Fitzgerald" loading="lazy">
+        </div>
+        <div class="album-cover">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Stan_Getz%2C_tenor_saxophonist_at_Kastrup_Airport_CPH%2C_Copenhagen_%28cropped%29.jpg/400px-Stan_Getz%2C_tenor_saxophonist_at_Kastrup_Airport_CPH%2C_Copenhagen_%28cropped%29.jpg" alt="Stan Getz" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Miles Davis Quote -->
+      <div class="about-quote">
+        <blockquote>"...you don't have to play a whole lot of notes. You just have to play the pretty ones..."</blockquote>
+        <cite>— Miles Davis</cite>
+      </div>
+
+      <!-- About Sections -->
+      <div class="about-section">
+        <h2>Laid-Back Jazz</h2>
+        <p><strong>Laid-Back Jazz</strong> is our signature, but it's only the first note in a much richer composition.</p>
+        <p>Tapped from our rare collection of over 15,000 jazz recordings, we offer six unique jazz radio stations:</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Mix 1 and Mix 2</h2>
+        <p>Laid-Back Jazz spanning eight decades from the 1950s through today.</p>
+        <p><strong>The artists:</strong> Miles Davis, John Coltrane, Wynton Marsalis, Bill Evans, Wes Montgomery, Brad Mehldau, Dizzy Gillespie, Stan Getz, Gerald Clayton, and thousands more.</p>
+        <p><strong>The vibe:</strong> Where elegance meets pure comfort. Relax to an unhurried, gentle swing, crafted with uncompromising artistic integrity to help you unwind and rejuvenate.</p>
+        <p><strong>Uses:</strong> Dinner parties. Reading. Driving. In the hot tub. On a walk. Writing code. Making love. Making lunch. Enhances creative energy.</p>
+        <p><strong>Note:</strong> Mix #1 used to be a three-hour delay of Mix #1. That is no longer the case. Now, <strong>Mix #1 and Mix #2 are two completely different Laid-Back Jazz mixes.</strong> Every day, 24/7/365, you hear a brand new and original playlist for both Mix #1 and Mix #2. <strong>There is absolutely zero repetition between the two channels</strong>, providing you with incomparable Laid-Back Jazz variety: hand-selected, meticulously curated, and artfully blended.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Dreams</h2>
+        <p>The Softest Laid-Back Jazz For Sleep.</p>
+        <p>Drift off to dreamland with our most ambient, ethereal jazz selections. Carefully curated to help you relax, unwind, and fall into a peaceful sleep.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Gems</h2>
+        <p>Vocal Standards from the Great American Songbook.</p>
+        <p>The finest jazz vocalists performing timeless classics. Tony Bennett, Ella Fitzgerald, Frank Sinatra, Diana Krall, and many more legendary voices.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Smooth Jazz</h2>
+        <p>Singers & instrumentalists in the contemporary jazz tradition.</p>
+        <p>Featuring artists like George Benson, Grover Washington Jr., Kenny G, and the best in smooth, soulful jazz.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Our Mission</h2>
+        <p>The Jazz Groove is operated by The Foundation to Advance Jazz, a 501(c)(3) nonprofit organization dedicated to preserving and promoting jazz music.</p>
+        <p>We believe jazz is America's classical music and deserves to be heard, appreciated, and supported. Your donations help us keep the music playing 24/7 without commercials.</p>
+        <p><a href="donate.html">Support us today</a> and help keep jazz alive for future generations.</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+              <path d="M20 5C12 5 8 12 8 20C8 28 12 35 20 35" stroke="#d4a84b" stroke-width="2" fill="none"/>
+              <circle cx="20" cy="20" r="4" fill="#d4a84b"/>
+              <path d="M24 12C28 14 30 17 30 20C30 23 28 26 24 28" stroke="#d4a84b" stroke-width="2" fill="none"/>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-the">THE</span>
+              <span class="logo-jazz">JAZZ</span>
+              <span class="logo-groove">GROOVE</span>
+            </div>
+          </div>
+          <p class="footer-tagline">The Foundation to Advance Jazz is a 501(c)(3) nonprofit organization.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>COMPANY</h4>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="blog.html">Blog</a>
+          </div>
+          <div class="footer-column">
+            <h4>SUPPORT US</h4>
+            <a href="donate.html">Donate</a>
+            <a href="#">Donate a Car</a>
+            <a href="help.html">Help Center</a>
+          </div>
+          <div class="footer-column">
+            <h4>OTHER LINKS</h4>
+            <a href="donate.html">Premium Plus</a>
+            <a href="jazz-tonight.html">Jazz Tonight</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Foundation to Advance Jazz</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Live Assistance Button -->
+    <button class="live-assistance" id="liveAssistance">
+      <span class="live-dot"></span>
+      LIVE ASSISTANCE
+    </button>
+  </div>
+
+  <script>
+    // Navigation dropdown
+    const navMoreBtn = document.getElementById('navMoreBtn');
+    const navDropdownMenu = document.getElementById('navDropdownMenu');
+
+    navMoreBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navDropdownMenu.classList.toggle('open');
+      navMoreBtn.classList.toggle('active');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!navDropdownMenu.contains(e.target)) {
+        navDropdownMenu.classList.remove('open');
+        navMoreBtn.classList.remove('active');
+      }
+    });
+  </script>
+</body>
+</html>
